@@ -9,7 +9,7 @@
 ; so an update keeps them; the uninstaller asks before removing them (default: keep).
 
 #ifndef AppVersion
-  #define AppVersion "1.0.0"
+  #define AppVersion "1.0.1"
 #endif
 #define AppName "Price Change Explainer"
 #define AppExe "PriceChangeExplainer.exe"
