@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="pce-token" content="{{SESSION_TOKEN}}">
+  <title>Price Change Explainer</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div>
+      <h1>Price Change Explainer</h1>
+      <p class="sub">Why did a product's material cost change since last year?</p>
+    </div>
+    <nav aria-label="Tools">
+      <button type="button" id="btn-checks" class="ghost">Data checks</button>
+      <button type="button" id="btn-reload" class="ghost">Reload files</button>
+      <button type="button" id="btn-settings" class="ghost">Settings</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="notice" role="status" aria-live="polite"></div>
+
+    <section id="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Products</h2>
+      <p class="hint">2025 cost from the frozen Old Product BOM sheets, 2026 cost from SAP's costed BOM. Choose a product to see why it changed.</p>
+      <div class="table-wrap">
+        <table id="products">
+          <caption class="visually-hidden">Material cost per product, last year and this year</caption>
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col" class="num">2025 (MYR)</th>
+              <th scope="col" class="num">2026 (MYR)</th>
+              <th scope="col" class="num">Change (MYR)</th>
+              <th scope="col" class="num">Change</th>
+              <th scope="col" class="num">Items up / down</th>
+            </tr>
+          </thead>
+          <tbody><tr><td colspan="6" class="empty">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="detail" hidden aria-labelledby="detail-title">
+      <button type="button" id="btn-back" class="ghost">← All products</button>
+      <h2 id="detail-title"></h2>
+      <div id="tiles" class="tiles"></div>
+      <div id="effects"></div>
+
+      <section aria-labelledby="ai-title" class="card">
+        <div class="row-between">
+          <h3 id="ai-title">Explanation for procurement</h3>
+          <div class="actions">
+            <button type="button" id="btn-explain" class="primary">Explain with AI</button>
+            <button type="button" id="btn-again" class="ghost" hidden>Ask the AI again</button>
+            <button type="button" id="btn-copy" class="ghost" hidden>Copy answer as text</button>
+          </div>
+        </div>
+        <div id="ai-progress" hidden role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="ai-progress-text">Asking the AI…</span>
+        </div>
+        <div id="answer"><p class="hint">The comparison below is calculated from the files. Press <strong>Explain with AI</strong> for a short explanation grouped by reason, with every reason traced to its file, sheet and row.</p></div>
+      </section>
+
+      <section aria-labelledby="items-title">
+        <h3 id="items-title">Items that changed</h3>
+        <p class="hint">Bars show each item's contribution to the change: <span class="key up"><span class="mark" aria-hidden="true">▲</span> increase</span> <span class="key down"><span class="mark" aria-hidden="true">▼</span> decrease</span>. Open an item to see every supplier's 2026 price changes and remarks.</p>
+        <div class="table-wrap">
+          <table id="items">
+            <caption class="visually-hidden">Items whose cost changed, largest effect first</caption>
+            <thead>
+              <tr>
+                <th scope="col">Item</th>
+                <th scope="col" class="num">Unit cost 2025 → 2026</th>
+                <th scope="col" class="num">Change (MYR)</th>
+                <th scope="col" class="num">Share of change</th>
+                <th scope="col" class="bar-col"><span class="visually-hidden">Contribution bar</span></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="unchanged" class="hint"></p>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="setup" aria-labelledby="setup-title">
+    <form id="setup-form" method="dialog" novalidate>
+      <h2 id="setup-title">Set up Price Change Explainer</h2>
+      <p class="hint">Your key is stored only on this computer, in your own data folder. It is never shown again in full.</p>
+
+      <fieldset>
+        <legend>AI service</legend>
+        <label for="f-key">AI service key <span class="req">(required)</span></label>
+        <div class="input-row">
+          <input id="f-key" name="api_key" type="password" autocomplete="off" spellcheck="false" aria-describedby="key-help key-status">
+          <button type="button" id="btn-show-key" class="ghost" aria-pressed="false">Show</button>
+          <button type="button" id="btn-test-key">Test key</button>
+        </div>
+        <p id="key-help" class="hint">Get a key from <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">platform.openai.com/api-keys</a>. The AI service charges your own account for each answer.</p>
+        <p id="key-status" class="status" role="status" aria-live="polite"></p>
+        <details>
+          <summary>Advanced</summary>
+          <label for="f-model">Model</label>
+          <input id="f-model" name="model" type="text" spellcheck="false">
+        </details>
+      </fieldset>
+
+      <fieldset id="folders">
+        <legend>Legacy system files</legend>
+        <label for="f-exports">Folder with the SAP export files <span class="req">(required unless you use the sample)</span></label>
+        <div class="input-row">
+          <input id="f-exports" type="text" spellcheck="false" aria-describedby="exports-status">
+          <button type="button" class="ghost" data-pick="f-exports">Browse…</button>
+        </div>
+        <p id="exports-status" class="status" role="status" aria-live="polite"></p>
+
+        <label for="f-company">Folder with the company's Excel files <span class="req">(required unless you use the sample)</span></label>
+        <div class="input-row">
+          <input id="f-company" type="text" spellcheck="false" aria-describedby="company-status">
+          <button type="button" class="ghost" data-pick="f-company">Browse…</button>
+        </div>
+        <p id="company-status" class="status" role="status" aria-live="polite"></p>
+      </fieldset>
+
+      <div class="sample">
+        <button type="button" id="btn-sample" aria-pressed="false">Use sample data</button>
+        <span id="sample-note" class="hint">Try the system with a small fictional sample instead of your own folders.</span>
+      </div>
+
+      <p id="save-status" class="status" role="status" aria-live="polite"></p>
+      <div class="actions end">
+        <button type="button" id="btn-cancel" class="ghost">Cancel</button>
+        <button type="button" id="btn-save" class="primary" disabled>Save and start</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="checks" aria-labelledby="checks-title">
+    <div class="row-between">
+      <h2 id="checks-title">Data checks</h2>
+      <button type="button" id="btn-close-checks" class="ghost">Close</button>
+    </div>
+    <div id="checks-body"></div>
+  </dialog>
+</body>
+</html>
