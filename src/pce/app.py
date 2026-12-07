@@ -336,7 +336,10 @@ def create_app() -> Flask:
         issues = load_table(folder, "issues")
         order = {"error": 0, "warning": 1, "info": 2}
         issues.sort(key=lambda i: order.get(i["severity"], 3))
-        return jsonify(issues=issues[:1000], conflicts=load_table(folder, "price_conflicts"))
+        # Dates as 2026-04-01: Flask would otherwise send them as "Wed, 01 Apr 2026 00:00:00 GMT".
+        conflicts = [{k: v.isoformat() if isinstance(v, date) else v for k, v in c.items()}
+                     for c in load_table(folder, "price_conflicts")]
+        return jsonify(issues=issues[:1000], conflicts=conflicts)
 
     return app
 
