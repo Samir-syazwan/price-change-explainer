@@ -195,6 +195,15 @@ everything the tool shows gets better with them.
 - [ARCHITECTURE.md](ARCHITECTURE.md): how the parts connect, the path from the files to one answer, the protection points.
 - Evidence: [submission/](submission/) (evaluation, cost, time saved), [logs/](logs/) (AI run log), [prompts/](prompts/).
 
+## AI assistance
+
+I used an AI coding assistant while building this project:
+- to draft and review code, tests, the installer scripts and the documentation;
+- to run the checks and the evaluation.
+
+I read the results, tested the system and made the decisions. Separately, the system itself uses the OpenAI API
+(gpt-6-luna) to group the suppliers' remarks into the explanation.
+
 ## Licence
 
 [MIT](LICENSE)
