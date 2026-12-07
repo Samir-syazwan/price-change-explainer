@@ -1,0 +1,58 @@
+# Builds the Windows installer on a v* tag and attaches it to the GitHub Release.
+#   git tag v1.0.0
+#   git push origin v1.0.0
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows-installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install libraries
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-build.txt pytest
+
+      - name: Run the tests
+        run: python -m pytest -q
+
+      - name: Build the program (PyInstaller)
+        run: python -m PyInstaller installer\PriceChangeExplainer.spec --noconfirm --distpath dist --workpath build
+
+      - name: Smoke test the built program
+        shell: pwsh
+        run: |
+          $p = Start-Process dist\PriceChangeExplainer\PriceChangeExplainer.exe -ArgumentList "--no-browser" -PassThru
+          $ok = $false
+          foreach ($i in 1..30) {
+            Start-Sleep -Seconds 2
+            try { $r = Invoke-WebRequest http://127.0.0.1:8765/api/status -UseBasicParsing; if ($r.StatusCode -eq 200) { $ok = $true; break } } catch {}
+          }
+          Stop-Process -Id $p.Id -Force
+          if (-not $ok) { throw "the built program did not answer on 127.0.0.1:8765" }
+
+      - name: Install Inno Setup
+        run: choco install innosetup --no-progress -y
+
+      - name: Build the installer (Inno Setup)
+        shell: pwsh
+        run: |
+          $version = "${{ github.ref_name }}".TrimStart("v")
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=$version" installer\PriceChangeExplainer.iss
+
+      - name: Attach to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/PriceChangeExplainer-Setup-*.exe
