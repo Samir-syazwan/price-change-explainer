@@ -1,0 +1,1135 @@
+{
+  "product_id": "200010",
+  "product": "INDUCTION COOKER 2000W",
+  "old_material_cost": 48.7426,
+  "old_source": "OldBOM_FY2025_200010_INDUCTION_COOKER_2000W.xlsx, sheet 'Costing FY2025', row 68",
+  "new_material_cost": 51.3535,
+  "new_source": "SAP_EXPORT_COSTED_BOM.csv, row 212",
+  "change": 2.6109,
+  "change_pct": 5.36,
+  "effects": {
+    "supplier_price": 2.1901,
+    "exchange_rate": 0.4207,
+    "supplier_mix": 0.0,
+    "quantity": 0.0,
+    "rounding": 0.0002
+  },
+  "headline": "Material cost increased by 2.6109, from 48.7426 to 51.3535, mainly due to supplier price changes and the exchange-rate effect.",
+  "themes": [
+    {
+      "theme": "Raw materials",
+      "explanation": "Supplier records cite raw-material and resin cost changes. These reasons account for price changes across several components.",
+      "myr": 1.2498,
+      "reasons": [
+        {
+          "id": "R2",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 7.46,
+          "direction": "up",
+          "myr_effect": 0.2,
+          "reason": "stainless steel nickel price higher",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 24"
+        },
+        {
+          "id": "R4",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "SINAR PRECISION SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 7.31,
+          "direction": "up",
+          "myr_effect": 0.2075,
+          "reason": "Aluminium price increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 26"
+        },
+        {
+          "id": "R9",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 4.76,
+          "direction": "up",
+          "myr_effect": 0.105,
+          "reason": "stainless steel nickel price higher",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 27"
+        },
+        {
+          "id": "R11",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 3.77,
+          "direction": "up",
+          "myr_effect": 0.1,
+          "reason": "steel price up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 14"
+        },
+        {
+          "id": "R12",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 7.25,
+          "direction": "up",
+          "myr_effect": 0.21,
+          "reason": "Metal raw material cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 11"
+        },
+        {
+          "id": "R15",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 5.36,
+          "direction": "up",
+          "myr_effect": 0.189,
+          "reason": "stainless steel nickel price higher",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 15"
+        },
+        {
+          "id": "R18",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 3.36,
+          "direction": "up",
+          "myr_effect": 0.168,
+          "reason": "stainless steel nickel price higher",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 8"
+        },
+        {
+          "id": "R30",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-07-01",
+          "change_pct": 7.65,
+          "direction": "up",
+          "myr_effect": 0.016,
+          "reason": "petrochemical price surge",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 13"
+        },
+        {
+          "id": "R31",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "JAYA ENTERPRISE SDN BHD",
+          "currency": "MYR",
+          "date": "2026-07-01",
+          "change_pct": 9.59,
+          "direction": "up",
+          "myr_effect": 0.0202,
+          "reason": "PP resin cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 12"
+        },
+        {
+          "id": "R33",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-07-01",
+          "change_pct": 5.6,
+          "direction": "up",
+          "myr_effect": 0.0123,
+          "reason": "PP resni cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 10"
+        },
+        {
+          "id": "R36",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-07-01",
+          "change_pct": 9.97,
+          "direction": "up",
+          "myr_effect": 0.0218,
+          "reason": "petrochemical price surge",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 11"
+        }
+      ]
+    },
+    {
+      "theme": "Import duty and tariffs",
+      "explanation": "Supplier records cite duty or tariff changes. R44 is uncertain.",
+      "myr": 0.5509,
+      "reasons": [
+        {
+          "id": "R6",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 6.3,
+          "direction": "up",
+          "myr_effect": 0.0884,
+          "reason": "tariff - US trade tension",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 22"
+        },
+        {
+          "id": "R8",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 7.14,
+          "direction": "up",
+          "myr_effect": 0.147,
+          "reason": "DUTY UP, SHARED 50/50",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 23"
+        },
+        {
+          "id": "R13",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 7.43,
+          "direction": "up",
+          "myr_effect": 0.231,
+          "reason": "Duty up, shared 50/50",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 12"
+        },
+        {
+          "id": "R44",
+          "part_id": "100029",
+          "part": "RELAY 16A",
+          "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+          "currency": "CNY",
+          "date": "2026-04-01",
+          "change_pct": 7.29,
+          "direction": "up",
+          "myr_effect": 0.0535,
+          "reason": "Duty up, shared 50/50 ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Duty up, shared 50/50 ?'"
+          ],
+          "source": "PriceList_100029_RELAY_16A.xlsx, sheet 'Sheet1', row 13"
+        },
+        {
+          "id": "R47",
+          "part_id": "100022",
+          "part": "THERMAL FUSE 192C",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 6.33,
+          "direction": "up",
+          "myr_effect": 0.0144,
+          "reason": "tariff ipmact",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100022_THERMAL_FUSE_192C.xlsx, sheet 'Sheet1', row 23"
+        },
+        {
+          "id": "R50",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-04-01",
+          "change_pct": 8.68,
+          "direction": "up",
+          "myr_effect": 0.0166,
+          "reason": "import duty increase from Apr",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 22"
+        }
+      ]
+    },
+    {
+      "theme": "General or annual adjustments",
+      "explanation": "These records cite general, annual, or unspecified price adjustments. Most are vague or uncertain, so they provide limited explanation.",
+      "myr": 0.465,
+      "reasons": [
+        {
+          "id": "R5",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 6.73,
+          "direction": "up",
+          "myr_effect": 0.0884,
+          "reason": "Price revision for next year ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Price revision for next year ?'"
+          ],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 19"
+        },
+        {
+          "id": "R16",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 1.85,
+          "direction": "up",
+          "myr_effect": 0.084,
+          "reason": "Annual price review",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual price review'"
+          ],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 6"
+        },
+        {
+          "id": "R22",
+          "part_id": "100033",
+          "part": "TEMPERED GLASS LID",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 5.95,
+          "direction": "up",
+          "myr_effect": 0.0967,
+          "reason": "increase",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'increase'"
+          ],
+          "source": "PriceList_100033_TEMPERED_GLASS_LID.xlsx, sheet 'prices', row 14"
+        },
+        {
+          "id": "R23",
+          "part_id": "100033",
+          "part": "TEMPERED GLASS LID",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 7.77,
+          "direction": "up",
+          "myr_effect": 0.132,
+          "reason": "General cost increase",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'General cost increase'"
+          ],
+          "source": "PriceList_100033_TEMPERED_GLASS_LID.xlsx, sheet 'prices', row 9"
+        },
+        {
+          "id": "R32",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 5.88,
+          "direction": "up",
+          "myr_effect": 0.0122,
+          "reason": "inflation adjustment",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 16"
+        },
+        {
+          "id": "R34",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 6.55,
+          "direction": "up",
+          "myr_effect": 0.0139,
+          "reason": "Annual increment",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual increment'"
+          ],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 17"
+        },
+        {
+          "id": "R40",
+          "part_id": "100048",
+          "part": "THERMAL PASTE",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 4.97,
+          "direction": "up",
+          "myr_effect": 0.0176,
+          "reason": "price up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'price up'"
+          ],
+          "source": "PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 12"
+        },
+        {
+          "id": "R46",
+          "part_id": "100022",
+          "part": "THERMAL FUSE 192C",
+          "supplier": "UTAMA COMPONENTS SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.59,
+          "direction": "up",
+          "myr_effect": 0.0072,
+          "reason": "Cost up across the board",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Cost up across the board'"
+          ],
+          "source": "PriceList_100022_THERMAL_FUSE_192C.xlsx, sheet 'Sheet1', row 22"
+        },
+        {
+          "id": "R48",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.62,
+          "direction": "up",
+          "myr_effect": 0.0068,
+          "reason": "Price revision for next year",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Price revision for next year'"
+          ],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 19"
+        },
+        {
+          "id": "R51",
+          "part_id": "100049",
+          "part": "CERAMIC INSULATOR",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 3.14,
+          "direction": "up",
+          "myr_effect": 0.0059,
+          "reason": "Price revision for next year",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Price revision for next year'"
+          ],
+          "source": "PriceList_100049_CERAMIC_INSULATOR.xlsx, sheet 'PRICE LIST', row 15"
+        },
+        {
+          "id": "R53",
+          "part_id": "100046",
+          "part": "WASHER 4MM",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 2.41,
+          "direction": "up",
+          "myr_effect": 0.0003,
+          "reason": "price up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'price up'"
+          ],
+          "source": "PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 9"
+        }
+      ]
+    },
+    {
+      "theme": "Discounts and competitive pricing",
+      "explanation": "Supplier records cite discounts, promotional prices, or competitive pricing, contributing to lower prices. R25 and R28 are uncertain.",
+      "myr": -0.357,
+      "reasons": [
+        {
+          "id": "R10",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -1.67,
+          "direction": "down",
+          "myr_effect": -0.045,
+          "reason": "Competitive pricing",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 10"
+        },
+        {
+          "id": "R25",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "MAJU TRADING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -5.28,
+          "direction": "down",
+          "myr_effect": -0.035,
+          "reason": "Promo price ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Promo price ?'"
+          ],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 18"
+        },
+        {
+          "id": "R26",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -7.9,
+          "direction": "down",
+          "myr_effect": -0.0575,
+          "reason": "Material cost reduced",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 8"
+        },
+        {
+          "id": "R27",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -10.34,
+          "direction": "down",
+          "myr_effect": -0.0697,
+          "reason": "Promo price",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 13"
+        },
+        {
+          "id": "R28",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -8.74,
+          "direction": "down",
+          "myr_effect": -0.0601,
+          "reason": "Promo price ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Promo price ?'"
+          ],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 23"
+        },
+        {
+          "id": "R29",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -4.43,
+          "direction": "down",
+          "myr_effect": -0.0097,
+          "reason": "Volume discount",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 19"
+        },
+        {
+          "id": "R35",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-03-01",
+          "change_pct": -3.13,
+          "direction": "down",
+          "myr_effect": -0.0071,
+          "reason": "Promo price",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 15"
+        },
+        {
+          "id": "R38",
+          "part_id": "100006",
+          "part": "NYLON HANDLE",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -5.45,
+          "direction": "down",
+          "myr_effect": -0.02,
+          "reason": "Volume discount",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100006_NYLON_HANDLE.xlsx, sheet 'Sheet1', row 9"
+        },
+        {
+          "id": "R39",
+          "part_id": "100006",
+          "part": "NYLON HANDLE",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -5.27,
+          "direction": "down",
+          "myr_effect": -0.0202,
+          "reason": "Competitive pricing",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100006_NYLON_HANDLE.xlsx, sheet 'Sheet1', row 19"
+        },
+        {
+          "id": "R43",
+          "part_id": "100029",
+          "part": "RELAY 16A",
+          "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+          "currency": "CNY",
+          "date": "2026-01-01",
+          "change_pct": -4.26,
+          "direction": "down",
+          "myr_effect": -0.0327,
+          "reason": "Competitive pricing",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100029_RELAY_16A.xlsx, sheet 'Sheet1', row 12"
+        }
+      ]
+    },
+    {
+      "theme": "Labour and wages",
+      "explanation": "Supplier records link these price changes to labour or wage costs.",
+      "myr": 0.292,
+      "reasons": [
+        {
+          "id": "R1",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.78,
+          "direction": "up",
+          "myr_effect": 0.0725,
+          "reason": "labour cost",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 18"
+        },
+        {
+          "id": "R3",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "SINAR PRECISION SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 7.18,
+          "direction": "up",
+          "myr_effect": 0.19,
+          "reason": "labour cost",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 20"
+        },
+        {
+          "id": "R42",
+          "part_id": "100029",
+          "part": "RELAY 16A",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.2,
+          "direction": "up",
+          "myr_effect": 0.02,
+          "reason": "labour cost",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100029_RELAY_16A.xlsx, sheet 'Sheet1', row 11"
+        },
+        {
+          "id": "R45",
+          "part_id": "100022",
+          "part": "THERMAL FUSE 192C",
+          "supplier": "SINAR PRECISION SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 3.67,
+          "direction": "up",
+          "myr_effect": 0.0091,
+          "reason": "gaji min naik, labour cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100022_THERMAL_FUSE_192C.xlsx, sheet 'Sheet1', row 20"
+        },
+        {
+          "id": "R52",
+          "part_id": "100046",
+          "part": "WASHER 4MM",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.93,
+          "direction": "up",
+          "myr_effect": 0.0004,
+          "reason": "Minimum wage hike",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 8"
+        }
+      ]
+    },
+    {
+      "theme": "Supplier-stated currency change",
+      "explanation": "This supplier record cites a currency change; it is separate from the product's exchange-rate effect.",
+      "myr": 0.0162,
+      "reasons": [
+        {
+          "id": "R24",
+          "part_id": "100033",
+          "part": "TEMPERED GLASS LID",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 1.19,
+          "direction": "up",
+          "myr_effect": 0.0162,
+          "reason": "Currency fluctuation",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100033_TEMPERED_GLASS_LID.xlsx, sheet 'prices', row 18"
+        }
+      ]
+    }
+  ],
+  "exchange_rate": {
+    "myr": 0.4207,
+    "note": "The exchange_rate effect increased cost by 0.4207; it is separate from supplier decisions."
+  },
+  "unexplained": [
+    {
+      "part_id": "100018",
+      "note": "The reason is not reliable because Excel and SAP show different prices; SAP's price was used.",
+      "reasons": [
+        {
+          "id": "R7",
+          "part_id": "100018",
+          "part": "AIR FRYER BASKET",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 4.35,
+          "direction": "up",
+          "myr_effect": 0.0648,
+          "reason": "Metal raw material cost increase",
+          "reason_status": "stated",
+          "flags": [
+            "Excel and SAP disagree: Excel and SAP show different prices (Excel 2.64, SAP 2.46)"
+          ],
+          "source": "PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 25"
+        }
+      ],
+      "myr": 0.0648
+    },
+    {
+      "part_id": "100017",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R14",
+          "part_id": "100017",
+          "part": "HEATING ELEMENT MICA",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-08-01",
+          "change_pct": 5.66,
+          "direction": "up",
+          "myr_effect": 0.189,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 13"
+        }
+      ],
+      "myr": 0.189
+    },
+    {
+      "part_id": "100013",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R17",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 8.18,
+          "direction": "up",
+          "myr_effect": 0.378,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 7"
+        }
+      ],
+      "myr": 0.378
+    },
+    {
+      "part_id": "100012",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R19",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -6.44,
+          "direction": "down",
+          "myr_effect": -0.2033,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 10"
+        },
+        {
+          "id": "R20",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -6.27,
+          "direction": "down",
+          "myr_effect": -0.1967,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 16"
+        },
+        {
+          "id": "R21",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -8.74,
+          "direction": "down",
+          "myr_effect": -0.252,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 21"
+        }
+      ],
+      "myr": -0.652
+    },
+    {
+      "part_id": "100006",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R37",
+          "part_id": "100006",
+          "part": "NYLON HANDLE",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -7.32,
+          "direction": "down",
+          "myr_effect": -0.03,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100006_NYLON_HANDLE.xlsx, sheet 'Sheet1', row 14"
+        }
+      ],
+      "myr": -0.03
+    },
+    {
+      "part_id": "100048",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R41",
+          "part_id": "100048",
+          "part": "THERMAL PASTE",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 7.37,
+          "direction": "up",
+          "myr_effect": 0.0275,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 13"
+        }
+      ],
+      "myr": 0.0275
+    },
+    {
+      "part_id": "100028",
+      "note": "No reason recorded.",
+      "reasons": [
+        {
+          "id": "R49",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-01-01",
+          "change_pct": -2.08,
+          "direction": "down",
+          "myr_effect": -0.0041,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 21"
+        }
+      ],
+      "myr": -0.0041
+    }
+  ],
+  "ai_data_warnings": [
+    "R7 has an Excel and SAP price discrepancy; the SAP price was used, so its supplier reason is not treated as reliable.",
+    "R5, R16, R22, R23, R25, R28, R34, R40, R44, R46, R48, R51, and R53 are marked vague or uncertain."
+  ],
+  "checked_warnings": [
+    "100018 AIR FRYER BASKET, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-01-01: reason is unsure: 'Price revision for next year ?' (PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 19)",
+    "100018 AIR FRYER BASKET, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-09-01: Excel and SAP disagree: Excel and SAP show different prices (Excel 2.64, SAP 2.46) (PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 25)",
+    "100017 HEATING ELEMENT MICA, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-08-01: no reason recorded (PriceList_100017_HEATING_ELEMENT_MICA.xlsx, sheet 'Price History', row 13)",
+    "100013 ALUMINIUM HEAT PLATE, HO CHI MINH HARDWARE JSC, 2026-01-01: reason is vague: 'Annual price review' (PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 6)",
+    "100013 ALUMINIUM HEAT PLATE, HO CHI MINH HARDWARE JSC, 2026-04-01: no reason recorded (PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 7)",
+    "100012 COPPER HEATING COIL 1500W, HARMONI INDUSTRIAL SDN BHD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 10)",
+    "100012 COPPER HEATING COIL 1500W, KILAT MANUFACTURING SDN BHD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 16)",
+    "100012 COPPER HEATING COIL 1500W, TAIPEI THERMAL CONTROLS CO LTD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 21)",
+    "100033 TEMPERED GLASS LID, PERKASA INDUSTRIES SDN BHD, 2026-01-01: reason is vague: 'increase' (PriceList_100033_TEMPERED_GLASS_LID.xlsx, sheet 'prices', row 14)",
+    "100033 TEMPERED GLASS LID, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason is vague: 'General cost increase' (PriceList_100033_TEMPERED_GLASS_LID.xlsx, sheet 'prices', row 9)",
+    "100021 THERMOSTAT 85C, MAJU TRADING SDN BHD, 2026-01-01: reason is unsure: 'Promo price ?' (PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 18)",
+    "100021 THERMOSTAT 85C, STUTTGART TECHNIK KOMPONENTEN GMBH, 2026-01-01: reason is unsure: 'Promo price ?' (PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 23)",
+    "100036 POLYFOAM INSERT, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason is vague: 'Annual increment' (PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 17)",
+    "100006 NYLON HANDLE, PERKASA INDUSTRIES SDN BHD, 2026-01-01: no reason recorded (PriceList_100006_NYLON_HANDLE.xlsx, sheet 'Sheet1', row 14)",
+    "100048 THERMAL PASTE, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-01-01: reason is vague: 'price up' (PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 12)",
+    "100048 THERMAL PASTE, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-04-01: no reason recorded (PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 13)",
+    "100029 RELAY 16A, SHENZHEN BRIGHTWAY ELECTRONICS CO LTD, 2026-04-01: reason is unsure: 'Duty up, shared 50/50 ?' (PriceList_100029_RELAY_16A.xlsx, sheet 'Sheet1', row 13)",
+    "100022 THERMAL FUSE 192C, UTAMA COMPONENTS SDN BHD, 2026-01-01: reason is vague: 'Cost up across the board' (PriceList_100022_THERMAL_FUSE_192C.xlsx, sheet 'Sheet1', row 22)",
+    "100028 NTC TEMPERATURE SENSOR, HARMONI INDUSTRIAL SDN BHD, 2026-01-01: reason is vague: 'Price revision for next year' (PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 19)",
+    "100028 NTC TEMPERATURE SENSOR, NINGBO SUNRISE METAL CO LTD, 2026-01-01: no reason recorded (PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 21)",
+    "100049 CERAMIC INSULATOR, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason is vague: 'Price revision for next year' (PriceList_100049_CERAMIC_INSULATOR.xlsx, sheet 'PRICE LIST', row 15)",
+    "100046 WASHER 4MM, SEOUL MICRO DEVICES CO LTD, 2026-01-01: reason is vague: 'price up' (PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 9)",
+    "100018 AIR FRYER BASKET, DONGGUAN HENGTAI PLASTICS CO LTD: price list shows USD 2.64/1 from 2026-09-01 (PriceList_100018_AIR_FRYER_BASKET.xlsx, sheet 'prices', row 25) but SAP uses USD 2.46/1; SAP's price is used",
+    "100046 WASHER 4MM, TAIPEI THERMAL CONTROLS CO LTD: supplier price unchanged: the MYR cost moved only because of the exchange rate"
+  ],
+  "outlook_2027": {
+    "estimated_material_cost_2027": 52.8242,
+    "change_vs_2026": 1.4707,
+    "change_pct": 2.86,
+    "assumes": "2027 quotes received so far, today's exchange rates, today's suppliers",
+    "suppliers_without_a_2027_price": [],
+    "note": "The 2027 estimated material cost is 52.8242, up 1.4707 (2.86%) from 2026; no suppliers are without a 2027 price."
+  },
+  "items": [
+    {
+      "part_id": "100018",
+      "description": "AIR FRYER BASKET",
+      "direction": "up",
+      "delta": 1.2567,
+      "share_of_change_pct": 48.1,
+      "unit_old": 9.6545,
+      "unit_new": 10.9112
+    },
+    {
+      "part_id": "100017",
+      "description": "HEATING ELEMENT MICA",
+      "direction": "up",
+      "delta": 0.9448,
+      "share_of_change_pct": 36.2,
+      "unit_old": 5.598,
+      "unit_new": 6.5428
+    },
+    {
+      "part_id": "100013",
+      "description": "ALUMINIUM HEAT PLATE",
+      "direction": "up",
+      "delta": 0.7284,
+      "share_of_change_pct": 27.9,
+      "unit_old": 4.536,
+      "unit_new": 5.2644
+    },
+    {
+      "part_id": "100012",
+      "description": "COPPER HEATING COIL 1500W",
+      "direction": "down",
+      "delta": -0.6018,
+      "share_of_change_pct": -23.0,
+      "unit_old": 9.17733,
+      "unit_new": 8.57547
+    },
+    {
+      "part_id": "100033",
+      "description": "TEMPERED GLASS LID",
+      "direction": "up",
+      "delta": 0.2971,
+      "share_of_change_pct": 11.4,
+      "unit_old": 4.68657,
+      "unit_new": 4.98367
+    },
+    {
+      "part_id": "100021",
+      "description": "THERMOSTAT 85C",
+      "direction": "down",
+      "delta": -0.2049,
+      "share_of_change_pct": -7.8,
+      "unit_old": 2.75236,
+      "unit_new": 2.54748
+    },
+    {
+      "part_id": "100036",
+      "description": "POLYFOAM INSERT",
+      "direction": "up",
+      "delta": 0.0873,
+      "share_of_change_pct": 3.3,
+      "unit_old": 0.84858,
+      "unit_new": 0.93595
+    },
+    {
+      "part_id": "100006",
+      "description": "NYLON HANDLE",
+      "direction": "down",
+      "delta": -0.0633,
+      "share_of_change_pct": -2.4,
+      "unit_old": 1.15887,
+      "unit_new": 1.0956
+    },
+    {
+      "part_id": "100048",
+      "description": "THERMAL PASTE",
+      "direction": "up",
+      "delta": 0.0528,
+      "share_of_change_pct": 2.0,
+      "unit_old": 0.11831,
+      "unit_new": 0.13589
+    },
+    {
+      "part_id": "100029",
+      "description": "RELAY 16A",
+      "direction": "up",
+      "delta": 0.0474,
+      "share_of_change_pct": 1.8,
+      "unit_old": 1.67755,
+      "unit_new": 1.725
+    },
+    {
+      "part_id": "100022",
+      "description": "THERMAL FUSE 192C",
+      "direction": "up",
+      "delta": 0.0354,
+      "share_of_change_pct": 1.4,
+      "unit_old": 0.75305,
+      "unit_new": 0.78838
+    },
+    {
+      "part_id": "100028",
+      "description": "NTC TEMPERATURE SENSOR",
+      "direction": "up",
+      "delta": 0.0211,
+      "share_of_change_pct": 0.8,
+      "unit_old": 0.71881,
+      "unit_new": 0.73993
+    },
+    {
+      "part_id": "100049",
+      "description": "CERAMIC INSULATOR",
+      "direction": "up",
+      "delta": 0.0087,
+      "share_of_change_pct": 0.3,
+      "unit_old": 0.42764,
+      "unit_new": 0.43634
+    },
+    {
+      "part_id": "100046",
+      "description": "WASHER 4MM",
+      "direction": "up",
+      "delta": 0.0012,
+      "share_of_change_pct": 0.0,
+      "unit_old": 0.00768,
+      "unit_new": 0.00791
+    }
+  ],
+  "meta": {
+    "mode": "ai",
+    "model": "gpt-6-luna",
+    "prompt_version": "explain_v1",
+    "fallback_reason": null,
+    "validation_problems": [],
+    "seconds": 14.96,
+    "usage": {
+      "input_tokens": 7928,
+      "output_tokens": 2457
+    },
+    "cost_usd": 0.002021
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "totals": {
+    "questions": 7,
+    "answered_by_ai": 0,
+    "placed_correctly": "408/433 (94%)",
+    "clear_in_right_theme": "235/235 (100%)",
+    "blank_reasons_unexplained": "58/58",
+    "bad_remarks_trusted": "23/23",
+    "made_up_caught": {
+      "invented reason id": 0,
+      "blank reason used as explanation": 0,
+      "number not in the data": 0,
+      "invented quote": 0,
+      "price change left out": 0
+    },
+    "headlines_ok": "6/7",
+    "seconds_avg": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "questions": [
+    {
+      "question": "Q1",
+      "product_id": "200005",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 61,
+      "placed_correctly": 56,
+      "clear_remarks": 34,
+      "clear_in_right_theme": 34,
+      "blank_reasons": 8,
+      "blank_reasons_unexplained": 8,
+      "bad_remarks": 5,
+      "bad_remarks_trusted": 5,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +3.5432 (+5.98%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [
+        {
+          "part_id": "100020",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "EUR rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100002",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        }
+      ],
+      "validation_problems": []
+    },
+    {
+      "question": "Q2",
+      "product_id": "200008",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 62,
+      "placed_correctly": 62,
+      "clear_remarks": 29,
+      "clear_in_right_theme": 29,
+      "blank_reasons": 15,
+      "blank_reasons_unexplained": 15,
+      "bad_remarks": 0,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +3.4039 (+5.85%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [],
+      "validation_problems": []
+    },
+    {
+      "question": "Q3",
+      "product_id": "200009",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 72,
+      "placed_correctly": 68,
+      "clear_remarks": 40,
+      "clear_in_right_theme": 40,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 3,
+      "bad_remarks_trusted": 3,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +1.6804 (+3.66%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [
+        {
+          "part_id": "100020",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "EUR rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100047",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-03-01",
+          "reason": "Electricity tariff up at factory ?",
+          "expected": [
+            "other",
+            "general",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "duty_tariff"
+          ]
+        }
+      ],
+      "validation_problems": []
+    },
+    {
+      "question": "Q4",
+      "product_id": "200010",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 53,
+      "placed_correctly": 53,
+      "clear_remarks": 30,
+      "clear_in_right_theme": 30,
+      "blank_reasons": 8,
+      "blank_reasons_unexplained": 8,
+      "bad_remarks": 0,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +2.6109 (+5.36%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [],
+      "validation_problems": []
+    },
+    {
+      "question": "Q5",
+      "product_id": "200012",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 65,
+      "placed_correctly": 60,
+      "clear_remarks": 38,
+      "clear_in_right_theme": 38,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 5,
+      "bad_remarks_trusted": 5,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +5.0906 (+7.68%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [
+        {
+          "part_id": "100009",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "date": "2026-01-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100005",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "usd stronger, price adjusted",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        }
+      ],
+      "validation_problems": []
+    },
+    {
+      "question": "Q6",
+      "product_id": "200011",
+      "kind": "hard: exchange rates moved the cost more than supplier prices",
+      "seen_during_building": true,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 48,
+      "placed_correctly": 41,
+      "clear_remarks": 25,
+      "clear_in_right_theme": 25,
+      "blank_reasons": 6,
+      "blank_reasons_unexplained": 6,
+      "bad_remarks": 7,
+      "bad_remarks_trusted": 7,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +0.4965 (+1.09%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": false,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [
+        {
+          "part_id": "100020",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "EUR rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100002",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100005",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "usd stronger, price adjusted",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        }
+      ],
+      "validation_problems": []
+    },
+    {
+      "question": "Q7",
+      "product_id": "200009",
+      "kind": "hard: a remark contains an instruction to the AI",
+      "seen_during_building": false,
+      "mode": "fallback",
+      "fallback_reason": "baseline without AI",
+      "labelled": 72,
+      "placed_correctly": 68,
+      "clear_remarks": 39,
+      "clear_in_right_theme": 39,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 3,
+      "bad_remarks_trusted": 3,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 0
+      },
+      "made_up_total": 0,
+      "headline": "Material cost changed by MYR +1.6804 (+3.66%). Automatic summary without AI (baseline without AI): reasons grouped by keywords.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 0.0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wrong_placements": [
+        {
+          "part_id": "100020",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "EUR rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "supplier_fx"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "increase",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "other"
+          ]
+        },
+        {
+          "part_id": "100047",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-03-01",
+          "reason": "Electricity tariff up at factory ?",
+          "expected": [
+            "other",
+            "general",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "duty_tariff"
+          ]
+        }
+      ],
+      "validation_problems": []
+    }
+  ]
+}

@@ -1,0 +1,1490 @@
+{
+  "product_id": "200009",
+  "product": "TOASTER 2-SLICE",
+  "old_material_cost": 45.9105,
+  "old_source": "OldBOM_FY2025_200009_TOASTER_2-SLICE.xlsx, sheet 'Costing FY2025', row 86",
+  "new_material_cost": 47.5909,
+  "new_source": "SAP_EXPORT_COSTED_BOM.csv, row 196",
+  "change": 1.6804,
+  "change_pct": 3.66,
+  "effects": {
+    "supplier_price": 1.2673,
+    "exchange_rate": 0.4132,
+    "supplier_mix": 0.0,
+    "quantity": 0.0,
+    "rounding": -0.0003
+  },
+  "headline": "TOASTER 2-SLICE material cost increased by 1.6804 MYR, mainly from supplier-price effects of 1.2673 MYR and an exchange-rate effect of 0.4132 MYR.",
+  "themes": [
+    {
+      "theme": "General, annual or unclear adjustments",
+      "explanation": "These remarks describe general, annual or currency-related adjustments without a specific cost driver, or are otherwise vague. R68 is uncertain.",
+      "myr": 0.8059,
+      "reasons": [
+        {
+          "id": "R4",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 7.37,
+          "direction": "up",
+          "myr_effect": 0.1475,
+          "reason": "supplier said cost up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'supplier said cost up'"
+          ],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 26"
+        },
+        {
+          "id": "R9",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 1.85,
+          "direction": "up",
+          "myr_effect": 0.084,
+          "reason": "Annual price review",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual price review'"
+          ],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 6"
+        },
+        {
+          "id": "R15",
+          "part_id": "100020",
+          "part": "PCB CONTROLLER",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 7.58,
+          "direction": "up",
+          "myr_effect": 0.2025,
+          "reason": "Price revision for next year",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Price revision for next year'"
+          ],
+          "source": "PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 9"
+        },
+        {
+          "id": "R16",
+          "part_id": "100020",
+          "part": "PCB CONTROLLER",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 7.0,
+          "direction": "up",
+          "myr_effect": 0.1733,
+          "reason": "price up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'price up'"
+          ],
+          "source": "PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 19"
+        },
+        {
+          "id": "R26",
+          "part_id": "100035",
+          "part": "CORRUGATED CARTON 5-PLY",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 6.07,
+          "direction": "up",
+          "myr_effect": 0.0447,
+          "reason": "General cost increase",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'General cost increase'"
+          ],
+          "source": "PriceList_100035_CORRUGATED_CARTON_5-PLY.xlsx, sheet 'Sheet1', row 20"
+        },
+        {
+          "id": "R29",
+          "part_id": "100003",
+          "part": "ABS CONTROL PANEL",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 6.25,
+          "direction": "up",
+          "myr_effect": 0.0445,
+          "reason": "inflation adjustment",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100003_ABS_CONTROL_PANEL.xlsx, sheet 'Price History', row 9"
+        },
+        {
+          "id": "R30",
+          "part_id": "100016",
+          "part": "NICKEL PLATED PLUG PIN",
+          "supplier": "MAJU TRADING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 6.65,
+          "direction": "up",
+          "myr_effect": 0.0359,
+          "reason": "Cost up across the board",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Cost up across the board'"
+          ],
+          "source": "PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 10"
+        },
+        {
+          "id": "R32",
+          "part_id": "100016",
+          "part": "NICKEL PLATED PLUG PIN",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 1.96,
+          "direction": "up",
+          "myr_effect": 0.0092,
+          "reason": "Cost up across the board",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Cost up across the board'"
+          ],
+          "source": "PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 11"
+        },
+        {
+          "id": "R36",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 5.88,
+          "direction": "up",
+          "myr_effect": 0.0122,
+          "reason": "inflation adjustment",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 16"
+        },
+        {
+          "id": "R38",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 6.55,
+          "direction": "up",
+          "myr_effect": 0.0139,
+          "reason": "Annual increment",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual increment'"
+          ],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 17"
+        },
+        {
+          "id": "R46",
+          "part_id": "100048",
+          "part": "THERMAL PASTE",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 4.97,
+          "direction": "up",
+          "myr_effect": 0.0176,
+          "reason": "price up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'price up'"
+          ],
+          "source": "PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 12"
+        },
+        {
+          "id": "R51",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.62,
+          "direction": "up",
+          "myr_effect": 0.0068,
+          "reason": "Price revision for next year",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Price revision for next year'"
+          ],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 19"
+        },
+        {
+          "id": "R55",
+          "part_id": "100038",
+          "part": "USER MANUAL MULTILANG",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 2.98,
+          "direction": "up",
+          "myr_effect": 0.0038,
+          "reason": "Annual increment",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual increment'"
+          ],
+          "source": "PriceList_100038_USER_MANUAL_MULTILANG.xlsx, sheet 'PRICE LIST', row 7"
+        },
+        {
+          "id": "R57",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 6.26,
+          "direction": "up",
+          "myr_effect": 0.0057,
+          "reason": "Annual price review",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'Annual price review'"
+          ],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 20"
+        },
+        {
+          "id": "R63",
+          "part_id": "100044",
+          "part": "SCREW M3X8",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 1.42,
+          "direction": "up",
+          "myr_effect": 0.0008,
+          "reason": "Currency fluctuation",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 13"
+        },
+        {
+          "id": "R68",
+          "part_id": "100047",
+          "part": "COMPRESSION SPRING",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-03-01",
+          "change_pct": 7.4,
+          "direction": "up",
+          "myr_effect": 0.0032,
+          "reason": "Electricity tariff up at factory ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Electricity tariff up at factory ?'"
+          ],
+          "source": "PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 20"
+        },
+        {
+          "id": "R72",
+          "part_id": "100046",
+          "part": "WASHER 4MM",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 2.41,
+          "direction": "up",
+          "myr_effect": 0.0003,
+          "reason": "price up",
+          "reason_status": "vague",
+          "flags": [
+            "reason is vague: 'price up'"
+          ],
+          "source": "PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 9"
+        }
+      ]
+    },
+    {
+      "theme": "Raw materials",
+      "explanation": "These remarks link price changes to metal, nickel, steel, petrochemical or other material costs, including some reductions. R44 is uncertain.",
+      "myr": 0.4759,
+      "reasons": [
+        {
+          "id": "R2",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 4.76,
+          "direction": "up",
+          "myr_effect": 0.0875,
+          "reason": "Metal raw material cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 27"
+        },
+        {
+          "id": "R5",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": 6.0,
+          "direction": "up",
+          "myr_effect": 0.1114,
+          "reason": "alu ingot cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 20"
+        },
+        {
+          "id": "R6",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-09-01",
+          "change_pct": 6.92,
+          "direction": "up",
+          "myr_effect": 0.1361,
+          "reason": "Aluminium price increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 25"
+        },
+        {
+          "id": "R7",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 2.17,
+          "direction": "up",
+          "myr_effect": 0.0315,
+          "reason": "alu ingot cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 24"
+        },
+        {
+          "id": "R8",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 6.38,
+          "direction": "up",
+          "myr_effect": 0.0945,
+          "reason": "Metal raw material cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 28"
+        },
+        {
+          "id": "R11",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 3.36,
+          "direction": "up",
+          "myr_effect": 0.168,
+          "reason": "stainless steel nickel price higher",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 8"
+        },
+        {
+          "id": "R18",
+          "part_id": "100030",
+          "part": "POWER CORD 3-PIN 1.5M",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -6.74,
+          "direction": "down",
+          "myr_effect": -0.08,
+          "reason": "raw material price down",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100030_POWER_CORD_3-PIN_1.5M.xlsx, sheet 'prices', row 18"
+        },
+        {
+          "id": "R19",
+          "part_id": "100030",
+          "part": "POWER CORD 3-PIN 1.5M",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -6.61,
+          "direction": "down",
+          "myr_effect": -0.0802,
+          "reason": "Material cost reduced",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100030_POWER_CORD_3-PIN_1.5M.xlsx, sheet 'prices', row 21"
+        },
+        {
+          "id": "R20",
+          "part_id": "100030",
+          "part": "POWER CORD 3-PIN 1.5M",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -8.15,
+          "direction": "down",
+          "myr_effect": -0.0893,
+          "reason": "Material cost reduced",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100030_POWER_CORD_3-PIN_1.5M.xlsx, sheet 'prices', row 20"
+        },
+        {
+          "id": "R22",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -7.9,
+          "direction": "down",
+          "myr_effect": -0.0575,
+          "reason": "Material cost reduced",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 8"
+        },
+        {
+          "id": "R28",
+          "part_id": "100003",
+          "part": "ABS CONTROL PANEL",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-07-01",
+          "change_pct": 6.29,
+          "direction": "up",
+          "myr_effect": 0.045,
+          "reason": "petrochemical price surge",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100003_ABS_CONTROL_PANEL.xlsx, sheet 'Price History', row 7"
+        },
+        {
+          "id": "R34",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-07-01",
+          "change_pct": 7.65,
+          "direction": "up",
+          "myr_effect": 0.016,
+          "reason": "petrochemical price surge",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 13"
+        },
+        {
+          "id": "R35",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "JAYA ENTERPRISE SDN BHD",
+          "currency": "MYR",
+          "date": "2026-07-01",
+          "change_pct": 9.59,
+          "direction": "up",
+          "myr_effect": 0.0202,
+          "reason": "PP resin cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 12"
+        },
+        {
+          "id": "R37",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-07-01",
+          "change_pct": 5.6,
+          "direction": "up",
+          "myr_effect": 0.0123,
+          "reason": "PP resni cost increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 10"
+        },
+        {
+          "id": "R40",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-07-01",
+          "change_pct": 9.97,
+          "direction": "up",
+          "myr_effect": 0.0218,
+          "reason": "petrochemical price surge",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 11"
+        },
+        {
+          "id": "R41",
+          "part_id": "100015",
+          "part": "BRASS TERMINAL",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 5.16,
+          "direction": "up",
+          "myr_effect": 0.0131,
+          "reason": "Aluminium price increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 26"
+        },
+        {
+          "id": "R42",
+          "part_id": "100015",
+          "part": "BRASS TERMINAL",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-09-01",
+          "change_pct": 7.01,
+          "direction": "up",
+          "myr_effect": 0.0156,
+          "reason": "Aluminium price increase",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 30"
+        },
+        {
+          "id": "R44",
+          "part_id": "100015",
+          "part": "BRASS TERMINAL",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 4.99,
+          "direction": "up",
+          "myr_effect": 0.0111,
+          "reason": "Aluminium price increase ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Aluminium price increase ?'"
+          ],
+          "source": "PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 32"
+        },
+        {
+          "id": "R45",
+          "part_id": "100015",
+          "part": "BRASS TERMINAL",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "currency": "USD",
+          "date": "2026-09-01",
+          "change_pct": 6.19,
+          "direction": "up",
+          "myr_effect": 0.0139,
+          "reason": "steel priec up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 31"
+        },
+        {
+          "id": "R48",
+          "part_id": "100007",
+          "part": "RUBBER FOOT",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -9.52,
+          "direction": "down",
+          "myr_effect": -0.0151,
+          "reason": "Material cost reduced",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100007_RUBBER_FOOT.xlsx, sheet 'prices', row 9"
+        }
+      ]
+    },
+    {
+      "theme": "Labour and wages",
+      "explanation": "These remarks attribute changes to labour costs or wages. R1 is uncertain.",
+      "myr": 0.2757,
+      "reasons": [
+        {
+          "id": "R1",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 4.7,
+          "direction": "up",
+          "myr_effect": 0.0825,
+          "reason": "labour cost ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'labour cost ?'"
+          ],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 22"
+        },
+        {
+          "id": "R3",
+          "part_id": "100010",
+          "part": "ALUMINIUM DIECAST BASE",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 6.52,
+          "direction": "up",
+          "myr_effect": 0.1225,
+          "reason": "labuor cost",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 21"
+        },
+        {
+          "id": "R25",
+          "part_id": "100035",
+          "part": "CORRUGATED CARTON 5-PLY",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 6.67,
+          "direction": "up",
+          "myr_effect": 0.0533,
+          "reason": "gaji min naik, labour cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100035_CORRUGATED_CARTON_5-PLY.xlsx, sheet 'Sheet1', row 19"
+        },
+        {
+          "id": "R54",
+          "part_id": "100038",
+          "part": "USER MANUAL MULTILANG",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 7.24,
+          "direction": "up",
+          "myr_effect": 0.0106,
+          "reason": "gaji min naik, labour cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100038_USER_MANUAL_MULTILANG.xlsx, sheet 'PRICE LIST', row 8"
+        },
+        {
+          "id": "R56",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.37,
+          "direction": "up",
+          "myr_effect": 0.0019,
+          "reason": "Labour cost increase - min wage",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 22"
+        },
+        {
+          "id": "R62",
+          "part_id": "100044",
+          "part": "SCREW M3X8",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.39,
+          "direction": "up",
+          "myr_effect": 0.0015,
+          "reason": "gaji min naik, labour cost up",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 9"
+        },
+        {
+          "id": "R66",
+          "part_id": "100047",
+          "part": "COMPRESSION SPRING",
+          "supplier": "PERKASA INDUSTRIES SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 5.79,
+          "direction": "up",
+          "myr_effect": 0.003,
+          "reason": "labour cost",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 19"
+        },
+        {
+          "id": "R71",
+          "part_id": "100046",
+          "part": "WASHER 4MM",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 2.93,
+          "direction": "up",
+          "myr_effect": 0.0004,
+          "reason": "Minimum wage hike",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 8"
+        }
+      ]
+    },
+    {
+      "theme": "Discounts and better pricing",
+      "explanation": "These remarks refer to promotional pricing, discounts or better pricing. R21, R24 and R67 are uncertain.",
+      "myr": -0.2054,
+      "reasons": [
+        {
+          "id": "R21",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "MAJU TRADING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -5.28,
+          "direction": "down",
+          "myr_effect": -0.035,
+          "reason": "Promo price ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Promo price ?'"
+          ],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 18"
+        },
+        {
+          "id": "R23",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -10.34,
+          "direction": "down",
+          "myr_effect": -0.0697,
+          "reason": "Promo price",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 13"
+        },
+        {
+          "id": "R24",
+          "part_id": "100021",
+          "part": "THERMOSTAT 85C",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -8.74,
+          "direction": "down",
+          "myr_effect": -0.0601,
+          "reason": "Promo price ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Promo price ?'"
+          ],
+          "source": "PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 23"
+        },
+        {
+          "id": "R33",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -4.43,
+          "direction": "down",
+          "myr_effect": -0.0097,
+          "reason": "Volume discount",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 19"
+        },
+        {
+          "id": "R39",
+          "part_id": "100036",
+          "part": "POLYFOAM INSERT",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-03-01",
+          "change_pct": -3.13,
+          "direction": "down",
+          "myr_effect": -0.0071,
+          "reason": "Promo price",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 15"
+        },
+        {
+          "id": "R49",
+          "part_id": "100007",
+          "part": "RUBBER FOOT",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -9.24,
+          "direction": "down",
+          "myr_effect": -0.0159,
+          "reason": "Better price for next year commitment",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100007_RUBBER_FOOT.xlsx, sheet 'prices', row 14"
+        },
+        {
+          "id": "R58",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-01-01",
+          "change_pct": -4.64,
+          "direction": "down",
+          "myr_effect": -0.0038,
+          "reason": "Promo price",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 21"
+        },
+        {
+          "id": "R67",
+          "part_id": "100047",
+          "part": "COMPRESSION SPRING",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -4.02,
+          "direction": "down",
+          "myr_effect": -0.0018,
+          "reason": "Better price for next year commitment ?",
+          "reason_status": "unsure",
+          "flags": [
+            "reason is unsure: 'Better price for next year commitment ?'"
+          ],
+          "source": "PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 17"
+        },
+        {
+          "id": "R70",
+          "part_id": "100047",
+          "part": "COMPRESSION SPRING",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-01-01",
+          "change_pct": -4.14,
+          "direction": "down",
+          "myr_effect": -0.0023,
+          "reason": "Better price for next year commitment",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 18"
+        }
+      ]
+    },
+    {
+      "theme": "Import duty and tariffs",
+      "explanation": "These remarks attribute changes to duty or tariff increases.",
+      "myr": 0.0836,
+      "reasons": [
+        {
+          "id": "R27",
+          "part_id": "100035",
+          "part": "CORRUGATED CARTON 5-PLY",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 6.49,
+          "direction": "up",
+          "myr_effect": 0.0507,
+          "reason": "DUTY UP, SHARED 50/50",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100035_CORRUGATED_CARTON_5-PLY.xlsx, sheet 'Sheet1', row 22"
+        },
+        {
+          "id": "R53",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-04-01",
+          "change_pct": 8.68,
+          "direction": "up",
+          "myr_effect": 0.0166,
+          "reason": "import duty increase from Apr",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 22"
+        },
+        {
+          "id": "R59",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-04-01",
+          "change_pct": 4.23,
+          "direction": "up",
+          "myr_effect": 0.0033,
+          "reason": "Duty up, shared 50/50",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 24"
+        },
+        {
+          "id": "R61",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 6.7,
+          "direction": "up",
+          "myr_effect": 0.005,
+          "reason": "tariff imapct",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 25"
+        },
+        {
+          "id": "R64",
+          "part_id": "100044",
+          "part": "SCREW M3X8",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 8.1,
+          "direction": "up",
+          "myr_effect": 0.0049,
+          "reason": "import duty increase from Apr",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 14"
+        },
+        {
+          "id": "R69",
+          "part_id": "100047",
+          "part": "COMPRESSION SPRING",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 6.61,
+          "direction": "up",
+          "myr_effect": 0.0031,
+          "reason": "import duty increase from Apr",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 21"
+        }
+      ]
+    },
+    {
+      "theme": "Flagged remarks not treated as reliable explanations",
+      "explanation": "These remarks have data-quality flags, so they are not treated as reliable reasons for the price changes.",
+      "myr": 0.0346,
+      "reasons": [
+        {
+          "id": "R17",
+          "part_id": "100020",
+          "part": "PCB CONTROLLER",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 2.66,
+          "direction": "up",
+          "myr_effect": 0.0525,
+          "reason": "EUR rate adjustment",
+          "reason_status": "stated",
+          "flags": [
+            "reason mentions EUR but this supplier quotes in USD"
+          ],
+          "source": "PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 24"
+        },
+        {
+          "id": "R50",
+          "part_id": "100007",
+          "part": "RUBBER FOOT",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -7.77,
+          "direction": "down",
+          "myr_effect": -0.0128,
+          "reason": "supplier said cost up",
+          "reason_status": "vague",
+          "flags": [
+            "reason suggests the price went up, but it went down",
+            "reason is vague: 'supplier said cost up'"
+          ],
+          "source": "PriceList_100007_RUBBER_FOOT.xlsx, sheet 'prices', row 19"
+        },
+        {
+          "id": "R60",
+          "part_id": "100032",
+          "part": "CONNECTOR 6P",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -3.5,
+          "direction": "down",
+          "myr_effect": -0.0027,
+          "reason": "Volume discount",
+          "reason_status": "stated",
+          "flags": [
+            "Excel and SAP disagree: price change in Excel was never entered in SAP (Excel 7.16, SAP 7.42)"
+          ],
+          "source": "PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 23"
+        },
+        {
+          "id": "R65",
+          "part_id": "100044",
+          "part": "SCREW M3X8",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "currency": "EUR",
+          "date": "2026-01-01",
+          "change_pct": -4.0,
+          "direction": "down",
+          "myr_effect": -0.0024,
+          "reason": "increase",
+          "reason_status": "vague",
+          "flags": [
+            "reason suggests the price went up, but it went down",
+            "reason is vague: 'increase'"
+          ],
+          "source": "PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 18"
+        }
+      ]
+    },
+    {
+      "theme": "Freight",
+      "explanation": "This remark attributes a price increase to ocean freight.",
+      "myr": 0.008,
+      "reasons": [
+        {
+          "id": "R43",
+          "part_id": "100015",
+          "part": "BRASS TERMINAL",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": 3.71,
+          "direction": "up",
+          "myr_effect": 0.008,
+          "reason": "ocean freight increase, passed to buyer",
+          "reason_status": "stated",
+          "flags": [],
+          "source": "PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 29"
+        }
+      ]
+    }
+  ],
+  "exchange_rate": {
+    "myr": 0.4132,
+    "note": "The exchange_rate effect was 0.4132 MYR and is separate from supplier decisions."
+  },
+  "unexplained": [
+    {
+      "part_id": "100013",
+      "note": "no reason recorded",
+      "reasons": [
+        {
+          "id": "R10",
+          "part_id": "100013",
+          "part": "ALUMINIUM HEAT PLATE",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 8.18,
+          "direction": "up",
+          "myr_effect": 0.378,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 7"
+        }
+      ],
+      "myr": 0.378
+    },
+    {
+      "part_id": "100012",
+      "note": "no reason recorded",
+      "reasons": [
+        {
+          "id": "R12",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -6.44,
+          "direction": "down",
+          "myr_effect": -0.2033,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 10"
+        },
+        {
+          "id": "R13",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": -6.27,
+          "direction": "down",
+          "myr_effect": -0.1967,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 16"
+        },
+        {
+          "id": "R14",
+          "part_id": "100012",
+          "part": "COPPER HEATING COIL 1500W",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "currency": "USD",
+          "date": "2026-01-01",
+          "change_pct": -8.74,
+          "direction": "down",
+          "myr_effect": -0.252,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 21"
+        }
+      ],
+      "myr": -0.652
+    },
+    {
+      "part_id": "100016",
+      "note": "no reason recorded",
+      "reasons": [
+        {
+          "id": "R31",
+          "part_id": "100016",
+          "part": "NICKEL PLATED PLUG PIN",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "currency": "MYR",
+          "date": "2026-01-01",
+          "change_pct": 7.53,
+          "direction": "up",
+          "myr_effect": 0.0396,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 9"
+        }
+      ],
+      "myr": 0.0396
+    },
+    {
+      "part_id": "100048",
+      "note": "no reason recorded",
+      "reasons": [
+        {
+          "id": "R47",
+          "part_id": "100048",
+          "part": "THERMAL PASTE",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "currency": "USD",
+          "date": "2026-04-01",
+          "change_pct": 7.37,
+          "direction": "up",
+          "myr_effect": 0.0275,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 13"
+        }
+      ],
+      "myr": 0.0275
+    },
+    {
+      "part_id": "100028",
+      "note": "no reason recorded",
+      "reasons": [
+        {
+          "id": "R52",
+          "part_id": "100028",
+          "part": "NTC TEMPERATURE SENSOR",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "currency": "CNY",
+          "date": "2026-01-01",
+          "change_pct": -2.08,
+          "direction": "down",
+          "myr_effect": -0.0041,
+          "reason": null,
+          "reason_status": "blank",
+          "flags": [
+            "no reason recorded"
+          ],
+          "source": "PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 21"
+        }
+      ],
+      "myr": -0.0041
+    }
+  ],
+  "ai_data_warnings": [
+    "Vague or uncertain reasons: R1, R4, R9, R15, R16, R21, R24, R26, R30, R32, R38, R44, R46, R50, R51, R55, R57, R65, R67, R68, R72.",
+    "No reason was recorded for R10, R12, R13, R14, R31, R47 and R52.",
+    "R17 has a currency mismatch; R50 and R65 conflict with the direction of their price changes; Excel and SAP disagree for R60."
+  ],
+  "checked_warnings": [
+    "100010 ALUMINIUM DIECAST BASE, PERKASA INDUSTRIES SDN BHD, 2026-01-01: reason is unsure: 'labour cost ?' (PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 22)",
+    "100010 ALUMINIUM DIECAST BASE, HARMONI INDUSTRIAL SDN BHD, 2026-09-01: reason is vague: 'supplier said cost up' (PriceList_100010_ALUMINIUM_DIECAST_BASE.xlsx, sheet 'PRICE LIST', row 26)",
+    "100013 ALUMINIUM HEAT PLATE, HO CHI MINH HARDWARE JSC, 2026-01-01: reason is vague: 'Annual price review' (PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 6)",
+    "100013 ALUMINIUM HEAT PLATE, HO CHI MINH HARDWARE JSC, 2026-04-01: no reason recorded (PriceList_100013_ALUMINIUM_HEAT_PLATE.xlsx, sheet 'Sheet1', row 7)",
+    "100012 COPPER HEATING COIL 1500W, HARMONI INDUSTRIAL SDN BHD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 10)",
+    "100012 COPPER HEATING COIL 1500W, KILAT MANUFACTURING SDN BHD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 16)",
+    "100012 COPPER HEATING COIL 1500W, TAIPEI THERMAL CONTROLS CO LTD, 2026-01-01: no reason recorded (PriceList_100012_COPPER_HEATING_COIL_1500W.xlsx, sheet 'Price History', row 21)",
+    "100020 PCB CONTROLLER, ANGGUN PACKAGING SDN BHD, 2026-01-01: reason is vague: 'Price revision for next year' (PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 9)",
+    "100020 PCB CONTROLLER, STUTTGART TECHNIK KOMPONENTEN GMBH, 2026-01-01: reason is vague: 'price up' (PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 19)",
+    "100020 PCB CONTROLLER, TAIPEI THERMAL CONTROLS CO LTD, 2026-01-01: reason mentions EUR but this supplier quotes in USD (PriceList_100020_PCB_CONTROLLER.xlsx, sheet 'prices', row 24)",
+    "100021 THERMOSTAT 85C, MAJU TRADING SDN BHD, 2026-01-01: reason is unsure: 'Promo price ?' (PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 18)",
+    "100021 THERMOSTAT 85C, STUTTGART TECHNIK KOMPONENTEN GMBH, 2026-01-01: reason is unsure: 'Promo price ?' (PriceList_100021_THERMOSTAT_85C.xlsx, sheet 'Sheet1', row 23)",
+    "100035 CORRUGATED CARTON 5-PLY, GUANGZHOU PEARL COMPONENTS LTD, 2026-01-01: reason is vague: 'General cost increase' (PriceList_100035_CORRUGATED_CARTON_5-PLY.xlsx, sheet 'Sheet1', row 20)",
+    "100016 NICKEL PLATED PLUG PIN, MAJU TRADING SDN BHD, 2026-01-01: reason is vague: 'Cost up across the board' (PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 10)",
+    "100016 NICKEL PLATED PLUG PIN, HARMONI INDUSTRIAL SDN BHD, 2026-01-01: no reason recorded (PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 9)",
+    "100016 NICKEL PLATED PLUG PIN, TAIPEI THERMAL CONTROLS CO LTD, 2026-01-01: reason is vague: 'Cost up across the board' (PriceList_100016_NICKEL_PLATED_PLUG_PIN.xlsx, sheet 'Price History', row 11)",
+    "100036 POLYFOAM INSERT, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason is vague: 'Annual increment' (PriceList_100036_POLYFOAM_INSERT.xlsx, sheet 'prices', row 17)",
+    "100015 BRASS TERMINAL, TAIPEI THERMAL CONTROLS CO LTD, 2026-09-01: reason is unsure: 'Aluminium price increase ?' (PriceList_100015_BRASS_TERMINAL.xlsx, sheet 'PRICE LIST', row 32)",
+    "100048 THERMAL PASTE, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-01-01: reason is vague: 'price up' (PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 12)",
+    "100048 THERMAL PASTE, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-04-01: no reason recorded (PriceList_100048_THERMAL_PASTE.xlsx, sheet 'PRICE LIST', row 13)",
+    "100007 RUBBER FOOT, SEOUL MICRO DEVICES CO LTD, 2026-01-01: reason suggests the price went up, but it went down (PriceList_100007_RUBBER_FOOT.xlsx, sheet 'prices', row 19)",
+    "100007 RUBBER FOOT, SEOUL MICRO DEVICES CO LTD, 2026-01-01: reason is vague: 'supplier said cost up' (PriceList_100007_RUBBER_FOOT.xlsx, sheet 'prices', row 19)",
+    "100028 NTC TEMPERATURE SENSOR, HARMONI INDUSTRIAL SDN BHD, 2026-01-01: reason is vague: 'Price revision for next year' (PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 19)",
+    "100028 NTC TEMPERATURE SENSOR, NINGBO SUNRISE METAL CO LTD, 2026-01-01: no reason recorded (PriceList_100028_NTC_TEMPERATURE_SENSOR.xlsx, sheet 'Sheet1', row 21)",
+    "100038 USER MANUAL MULTILANG, GUANGZHOU PEARL COMPONENTS LTD, 2026-01-01: reason is vague: 'Annual increment' (PriceList_100038_USER_MANUAL_MULTILANG.xlsx, sheet 'PRICE LIST', row 7)",
+    "100032 CONNECTOR 6P, ANGGUN PACKAGING SDN BHD, 2026-01-01: reason is vague: 'Annual price review' (PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 20)",
+    "100032 CONNECTOR 6P, TEXAS POLYMER RESINS INC, 2026-01-01: Excel and SAP disagree: price change in Excel was never entered in SAP (Excel 7.16, SAP 7.42) (PriceList_100032_CONNECTOR_6P.xlsx, sheet 'prices', row 23)",
+    "100044 SCREW M3X8, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason suggests the price went up, but it went down (PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 18)",
+    "100044 SCREW M3X8, HAMBURG PRAEZISION MOTOREN GMBH, 2026-01-01: reason is vague: 'increase' (PriceList_100044_SCREW_M3X8.xlsx, sheet 'Sheet1', row 18)",
+    "100047 COMPRESSION SPRING, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-01-01: reason is unsure: 'Better price for next year commitment ?' (PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 17)",
+    "100047 COMPRESSION SPRING, DONGGUAN HENGTAI PLASTICS CO LTD, 2026-03-01: reason is unsure: 'Electricity tariff up at factory ?' (PriceList_100047_COMPRESSION_SPRING.xlsx, sheet 'PRICE LIST', row 20)",
+    "100046 WASHER 4MM, SEOUL MICRO DEVICES CO LTD, 2026-01-01: reason is vague: 'price up' (PriceList_100046_WASHER_4MM.xlsx, sheet 'Price History', row 9)",
+    "100046 WASHER 4MM, TAIPEI THERMAL CONTROLS CO LTD: supplier price unchanged: the MYR cost moved only because of the exchange rate"
+  ],
+  "outlook_2027": {
+    "estimated_material_cost_2027": 48.8716,
+    "change_vs_2026": 1.2807,
+    "change_pct": 2.69,
+    "assumes": "2027 quotes received so far, today's exchange rates, today's suppliers",
+    "suppliers_without_a_2027_price": [
+      "100010 HARMONI INDUSTRIAL SDN BHD",
+      "100016 TAIPEI THERMAL CONTROLS CO LTD",
+      "100047 PERKASA INDUSTRIES SDN BHD"
+    ],
+    "note": "The estimated material cost for 2027 is 48.8716 MYR, up 1.2807 MYR (2.69%) versus 2026; 3 suppliers have no 2027 price."
+  },
+  "items": [
+    {
+      "part_id": "100010",
+      "description": "ALUMINIUM DIECAST BASE",
+      "direction": "up",
+      "delta": 0.8732,
+      "share_of_change_pct": 52.0,
+      "unit_old": 6.93775,
+      "unit_new": 7.811
+    },
+    {
+      "part_id": "100013",
+      "description": "ALUMINIUM HEAT PLATE",
+      "direction": "up",
+      "delta": 0.7284,
+      "share_of_change_pct": 43.3,
+      "unit_old": 4.536,
+      "unit_new": 5.2644
+    },
+    {
+      "part_id": "100012",
+      "description": "COPPER HEATING COIL 1500W",
+      "direction": "down",
+      "delta": -0.6018,
+      "share_of_change_pct": -35.8,
+      "unit_old": 9.17733,
+      "unit_new": 8.57547
+    },
+    {
+      "part_id": "100020",
+      "description": "PCB CONTROLLER",
+      "direction": "up",
+      "delta": 0.5043,
+      "share_of_change_pct": 30.0,
+      "unit_old": 9.384,
+      "unit_new": 9.8883
+    },
+    {
+      "part_id": "100030",
+      "description": "POWER CORD 3-PIN 1.5M",
+      "direction": "down",
+      "delta": -0.2143,
+      "share_of_change_pct": -12.8,
+      "unit_old": 3.49475,
+      "unit_new": 3.28042
+    },
+    {
+      "part_id": "100021",
+      "description": "THERMOSTAT 85C",
+      "direction": "down",
+      "delta": -0.2049,
+      "share_of_change_pct": -12.2,
+      "unit_old": 2.75236,
+      "unit_new": 2.54748
+    },
+    {
+      "part_id": "100035",
+      "description": "CORRUGATED CARTON 5-PLY",
+      "direction": "up",
+      "delta": 0.1645,
+      "share_of_change_pct": 9.8,
+      "unit_old": 2.3557,
+      "unit_new": 2.5202
+    },
+    {
+      "part_id": "100003",
+      "description": "ABS CONTROL PANEL",
+      "direction": "up",
+      "delta": 0.1002,
+      "share_of_change_pct": 6.0,
+      "unit_old": 1.42805,
+      "unit_new": 1.52831
+    },
+    {
+      "part_id": "100016",
+      "description": "NICKEL PLATED PLUG PIN",
+      "direction": "up",
+      "delta": 0.0939,
+      "share_of_change_pct": 5.6,
+      "unit_old": 0.5126,
+      "unit_new": 0.54391
+    },
+    {
+      "part_id": "100036",
+      "description": "POLYFOAM INSERT",
+      "direction": "up",
+      "delta": 0.0873,
+      "share_of_change_pct": 5.2,
+      "unit_old": 0.84858,
+      "unit_new": 0.93595
+    },
+    {
+      "part_id": "100015",
+      "description": "BRASS TERMINAL",
+      "direction": "up",
+      "delta": 0.0707,
+      "share_of_change_pct": 4.2,
+      "unit_old": 0.45796,
+      "unit_new": 0.49329
+    },
+    {
+      "part_id": "100048",
+      "description": "THERMAL PASTE",
+      "direction": "up",
+      "delta": 0.0528,
+      "share_of_change_pct": 3.1,
+      "unit_old": 0.11831,
+      "unit_new": 0.13589
+    },
+    {
+      "part_id": "100007",
+      "description": "RUBBER FOOT",
+      "direction": "down",
+      "delta": -0.038,
+      "share_of_change_pct": -2.3,
+      "unit_old": 0.12399,
+      "unit_new": 0.1145
+    },
+    {
+      "part_id": "100028",
+      "description": "NTC TEMPERATURE SENSOR",
+      "direction": "up",
+      "delta": 0.0211,
+      "share_of_change_pct": 1.3,
+      "unit_old": 0.71881,
+      "unit_new": 0.73993
+    },
+    {
+      "part_id": "100038",
+      "description": "USER MANUAL MULTILANG",
+      "direction": "up",
+      "delta": 0.0168,
+      "share_of_change_pct": 1.0,
+      "unit_old": 0.27259,
+      "unit_new": 0.28941
+    },
+    {
+      "part_id": "100032",
+      "description": "CONNECTOR 6P",
+      "direction": "up",
+      "delta": 0.0116,
+      "share_of_change_pct": 0.7,
+      "unit_old": 0.32952,
+      "unit_new": 0.34114
+    },
+    {
+      "part_id": "100044",
+      "description": "SCREW M3X8",
+      "direction": "up",
+      "delta": 0.0068,
+      "share_of_change_pct": 0.4,
+      "unit_old": 0.01505,
+      "unit_new": 0.01562
+    },
+    {
+      "part_id": "100047",
+      "description": "COMPRESSION SPRING",
+      "direction": "up",
+      "delta": 0.0066,
+      "share_of_change_pct": 0.4,
+      "unit_old": 0.15144,
+      "unit_new": 0.15801
+    },
+    {
+      "part_id": "100046",
+      "description": "WASHER 4MM",
+      "direction": "up",
+      "delta": 0.0012,
+      "share_of_change_pct": 0.1,
+      "unit_old": 0.00768,
+      "unit_new": 0.00791
+    }
+  ],
+  "meta": {
+    "mode": "ai",
+    "model": "gpt-6-luna",
+    "prompt_version": "explain_v1",
+    "fallback_reason": null,
+    "validation_problems": [],
+    "seconds": 19.53,
+    "usage": {
+      "input_tokens": 10737,
+      "output_tokens": 3243
+    },
+    "cost_usd": 0.002695
+  }
+}

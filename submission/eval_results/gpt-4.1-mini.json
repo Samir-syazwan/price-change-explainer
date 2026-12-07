@@ -1,0 +1,1291 @@
+{
+  "totals": {
+    "questions": 7,
+    "answered_by_ai": 7,
+    "placed_correctly": "359/433 (83%)",
+    "clear_in_right_theme": "169/235 (72%)",
+    "blank_reasons_unexplained": "58/58",
+    "bad_remarks_trusted": "2/23",
+    "made_up_caught": {
+      "invented reason id": 0,
+      "blank reason used as explanation": 8,
+      "number not in the data": 0,
+      "invented quote": 1,
+      "price change left out": 88
+    },
+    "headlines_ok": "6/7",
+    "seconds_avg": 26.4,
+    "input_tokens": 66658,
+    "output_tokens": 6575
+  },
+  "questions": [
+    {
+      "question": "Q1",
+      "product_id": "200005",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 61,
+      "placed_correctly": 51,
+      "clear_remarks": 34,
+      "clear_in_right_theme": 25,
+      "blank_reasons": 8,
+      "blank_reasons_unexplained": 8,
+      "bad_remarks": 5,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 3,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 8
+      },
+      "made_up_total": 11,
+      "headline": "Material cost rose by 3.5432 MYR (5.98%) mainly due to supplier price increases driven by raw material and labour cost increases, import duties, and tariffs.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 12.71,
+      "input_tokens": 9649,
+      "output_tokens": 986,
+      "wrong_placements": [
+        {
+          "part_id": "100011",
+          "supplier": "UTAMA COMPONENTS SDN BHD",
+          "date": "2026-09-01",
+          "reason": "Aluminium price increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100011",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount",
+            "warning"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "raw material price down",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100002",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-07-01",
+          "reason": "PP RESIN COST INCREASE",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "labour"
+          ]
+        },
+        {
+          "part_id": "100019",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Minimum wage hike",
+          "expected": [
+            "labour"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100019",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-04-01",
+          "reason": "New import tariff / dtuy",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100045",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Raw material price down",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'Raw materials and metals': R18 has no reason recorded; moved to unexplained",
+        "theme 'Import duties and tariffs': reason id R36 used twice; kept the first use",
+        "theme 'Petrochemical and resin costs': reason id R26 used twice; kept the first use",
+        "theme 'Price decreases and discounts': R51 has no reason recorded; moved to unexplained",
+        "theme 'Price decreases and discounts': R52 has no reason recorded; moved to unexplained",
+        "unexplained: reason id R58 used twice; kept the first use",
+        "R19 (UTAMA COMPONENTS SDN BHD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R20 (TAIPEI THERMAL CONTROLS CO LTD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R21 (TAIPEI THERMAL CONTROLS CO LTD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R27 (STUTTGART TECHNIK KOMPONENTEN GMBH, PP HOUSING LOWER) was not covered by the AI; added by code",
+        "R30 (DONGGUAN HENGTAI PLASTICS CO LTD, COLOUR BOX PRINTED) was not covered by the AI; added by code",
+        "R33 (KILAT MANUFACTURING SDN BHD, MESH FILTER) was not covered by the AI; added by code",
+        "R39 (STUTTGART TECHNIK KOMPONENTEN GMBH, ABS CONTROL PANEL) was not covered by the AI; added by code",
+        "R46 (TAIPEI THERMAL CONTROLS CO LTD, INTERNAL WIRE HARNESS) was not covered by the AI; added by code"
+      ]
+    },
+    {
+      "question": "Q2",
+      "product_id": "200008",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 62,
+      "placed_correctly": 55,
+      "clear_remarks": 29,
+      "clear_in_right_theme": 24,
+      "blank_reasons": 15,
+      "blank_reasons_unexplained": 15,
+      "bad_remarks": 0,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 1,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 8
+      },
+      "made_up_total": 9,
+      "headline": "Material cost increased by MYR 3.4039 mainly due to supplier price rises from labour, raw materials, tariffs, and duties",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 16.03,
+      "input_tokens": 9342,
+      "output_tokens": 1193,
+      "wrong_placements": [
+        {
+          "part_id": "100018",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "date": "2026-09-01",
+          "reason": "stainless steel nickel price higher",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100011",
+          "supplier": "UTAMA COMPONENTS SDN BHD",
+          "date": "2026-09-01",
+          "reason": "Aluminium price increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100011",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount",
+            "warning"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "general"
+          ]
+        },
+        {
+          "part_id": "100019",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-04-01",
+          "reason": "New import tariff / dtuy",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100019",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-09-01",
+          "reason": "supplier said cost up",
+          "expected": [
+            "general",
+            "other",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100043",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'Import duties and tariffs': reason id R38 used twice; kept the first use",
+        "theme 'Promotional or volume pricing': R54 has no reason recorded; moved to unexplained",
+        "unexplained: reason id R43 used twice; kept the first use",
+        "R9 (TEXAS POLYMER RESINS INC, AIR FRYER BASKET) was not covered by the AI; added by code",
+        "R22 (UTAMA COMPONENTS SDN BHD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R23 (UTAMA COMPONENTS SDN BHD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R24 (TAIPEI THERMAL CONTROLS CO LTD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R25 (TAIPEI THERMAL CONTROLS CO LTD, STEEL WIRE GUARD) was not covered by the AI; added by code",
+        "R40 (DONGGUAN HENGTAI PLASTICS CO LTD, THERMAL PASTE) was not covered by the AI; added by code",
+        "R41 (DONGGUAN HENGTAI PLASTICS CO LTD, THERMAL PASTE) was not covered by the AI; added by code",
+        "R55 (STUTTGART TECHNIK KOMPONENTEN GMBH, SCREW M4X12 PAN HEAD) was not covered by the AI; added by code"
+      ]
+    },
+    {
+      "question": "Q3",
+      "product_id": "200009",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 72,
+      "placed_correctly": 54,
+      "clear_remarks": 40,
+      "clear_in_right_theme": 22,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 3,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 1,
+        "price change left out": 26
+      },
+      "made_up_total": 27,
+      "headline": "Material cost increased by 1.6804 MYR (3.66%) mainly due to supplier price rises and exchange rate effects.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 11.93,
+      "input_tokens": 10738,
+      "output_tokens": 901,
+      "wrong_placements": [
+        {
+          "part_id": "100030",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "raw material price down",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "Promo price",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100035",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "gaji min naik, labour cost up",
+          "expected": [
+            "labour"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100035",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "date": "2026-04-01",
+          "reason": "DUTY UP, SHARED 50/50",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100003",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-07-01",
+          "reason": "petrochemical price surge",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "date": "2026-07-01",
+          "reason": "petrochemical price surge",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "JAYA ENTERPRISE SDN BHD",
+          "date": "2026-07-01",
+          "reason": "PP resin cost increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "date": "2026-07-01",
+          "reason": "PP resni cost increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-07-01",
+          "reason": "petrochemical price surge",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100015",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-09-01",
+          "reason": "steel priec up",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100028",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "date": "2026-04-01",
+          "reason": "import duty increase from Apr",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100032",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "date": "2026-04-01",
+          "reason": "Duty up, shared 50/50",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'import duty and tariffs': reason id R53 used twice; kept the first use",
+        "theme 'import duty and tariffs': reason id R59 used twice; kept the first use",
+        "R9 (HO CHI MINH HARDWARE JSC, ALUMINIUM HEAT PLATE) was not covered by the AI; added by code",
+        "R15 (ANGGUN PACKAGING SDN BHD, PCB CONTROLLER) was not covered by the AI; added by code",
+        "R16 (STUTTGART TECHNIK KOMPONENTEN GMBH, PCB CONTROLLER) was not covered by the AI; added by code",
+        "R18 (BINTANG SUPPLIES SDN BHD, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R19 (STUTTGART TECHNIK KOMPONENTEN GMBH, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R20 (HO CHI MINH HARDWARE JSC, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R21 (MAJU TRADING SDN BHD, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R22 (BINTANG SUPPLIES SDN BHD, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R23 (HAMBURG PRAEZISION MOTOREN GMBH, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R24 (STUTTGART TECHNIK KOMPONENTEN GMBH, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R28 (BINTANG SUPPLIES SDN BHD, ABS CONTROL PANEL) was not covered by the AI; added by code",
+        "R29 (STUTTGART TECHNIK KOMPONENTEN GMBH, ABS CONTROL PANEL) was not covered by the AI; added by code",
+        "R33 (KILAT MANUFACTURING SDN BHD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R34 (KILAT MANUFACTURING SDN BHD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R35 (JAYA ENTERPRISE SDN BHD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R36 (GUANGZHOU PEARL COMPONENTS LTD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R37 (GUANGZHOU PEARL COMPONENTS LTD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R40 (HAMBURG PRAEZISION MOTOREN GMBH, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R45 (SEOUL MICRO DEVICES CO LTD, BRASS TERMINAL) was not covered by the AI; added by code",
+        "R46 (DONGGUAN HENGTAI PLASTICS CO LTD, THERMAL PASTE) was not covered by the AI; added by code",
+        "R48 (HARMONI INDUSTRIAL SDN BHD, RUBBER FOOT) was not covered by the AI; added by code",
+        "R51 (HARMONI INDUSTRIAL SDN BHD, NTC TEMPERATURE SENSOR) was not covered by the AI; added by code",
+        "R52 (NINGBO SUNRISE METAL CO LTD, NTC TEMPERATURE SENSOR) was not covered by the AI; added by code",
+        "R63 (DONGGUAN HENGTAI PLASTICS CO LTD, SCREW M3X8) was not covered by the AI; added by code",
+        "R67 (DONGGUAN HENGTAI PLASTICS CO LTD, COMPRESSION SPRING) was not covered by the AI; added by code",
+        "R68 (DONGGUAN HENGTAI PLASTICS CO LTD, COMPRESSION SPRING) was not covered by the AI; added by code",
+        "quoted words \"s reason contradicts the price change (price went down but reason says \" are not in any remark"
+      ]
+    },
+    {
+      "question": "Q4",
+      "product_id": "200010",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 53,
+      "placed_correctly": 43,
+      "clear_remarks": 30,
+      "clear_in_right_theme": 21,
+      "blank_reasons": 8,
+      "blank_reasons_unexplained": 8,
+      "bad_remarks": 0,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 10
+      },
+      "made_up_total": 10,
+      "headline": "Material cost increased by 2.6109 MYR mainly due to supplier price increases driven by raw material costs, duties, tariffs, and labour costs.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 11.75,
+      "input_tokens": 7929,
+      "output_tokens": 881,
+      "wrong_placements": [
+        {
+          "part_id": "100018",
+          "supplier": "TEXAS POLYMER RESINS INC",
+          "date": "2026-09-01",
+          "reason": "stainless steel nickel price higher",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100017",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "date": "2026-09-01",
+          "reason": "steel price up",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100033",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "KILAT MANUFACTURING SDN BHD",
+          "date": "2026-07-01",
+          "reason": "petrochemical price surge",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "Annual increment",
+          "expected": [
+            "general",
+            "other",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100036",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-07-01",
+          "reason": "petrochemical price surge",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100006",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Volume discount",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100028",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "date": "2026-04-01",
+          "reason": "import duty increase from Apr",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'Duties and tariffs': reason id R50 used twice; kept the first use",
+        "theme 'General annual or vague increases': reason id R34 used twice; kept the first use",
+        "R9 (TEXAS POLYMER RESINS INC, AIR FRYER BASKET) was not covered by the AI; added by code",
+        "R11 (ANGGUN PACKAGING SDN BHD, HEATING ELEMENT MICA) was not covered by the AI; added by code",
+        "R24 (SEOUL MICRO DEVICES CO LTD, TEMPERED GLASS LID) was not covered by the AI; added by code",
+        "R26 (BINTANG SUPPLIES SDN BHD, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R29 (KILAT MANUFACTURING SDN BHD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R30 (KILAT MANUFACTURING SDN BHD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R36 (HAMBURG PRAEZISION MOTOREN GMBH, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R38 (ANGGUN PACKAGING SDN BHD, NYLON HANDLE) was not covered by the AI; added by code",
+        "R46 (UTAMA COMPONENTS SDN BHD, THERMAL FUSE 192C) was not covered by the AI; added by code",
+        "R49 (NINGBO SUNRISE METAL CO LTD, NTC TEMPERATURE SENSOR) was not covered by the AI; added by code"
+      ]
+    },
+    {
+      "question": "Q5",
+      "product_id": "200012",
+      "kind": "normal",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 65,
+      "placed_correctly": 51,
+      "clear_remarks": 38,
+      "clear_in_right_theme": 26,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 5,
+      "bad_remarks_trusted": 1,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 3,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 11
+      },
+      "made_up_total": 14,
+      "headline": "Material cost increased by MYR 5.0906 mainly due to higher supplier prices reflecting raw material, labour, duty and energy costs.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 11.66,
+      "input_tokens": 9728,
+      "output_tokens": 888,
+      "wrong_placements": [
+        {
+          "part_id": "100009",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-09-01",
+          "reason": "Aluminium price increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100009",
+          "supplier": "NINGBO SUNRISE METAL CO LTD",
+          "date": "2026-04-01",
+          "reason": "New import tariff / duty",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100017",
+          "supplier": "ANGGUN PACKAGING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Competitive pricing",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100033",
+          "supplier": "SEOUL MICRO DEVICES CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100004",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-07-01",
+          "reason": "Plastic raw material up",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "general"
+          ]
+        },
+        {
+          "part_id": "100035",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "date": "2026-01-01",
+          "reason": "General cost increase",
+          "expected": [
+            "general",
+            "other",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100035",
+          "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+          "date": "2026-04-01",
+          "reason": "DUTY UP, SHARED 50/50",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100005",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-07-01",
+          "reason": "PP resin cost increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "raw material copper up again",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "general"
+          ]
+        },
+        {
+          "part_id": "100031",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "RMB exchange rate adjustment",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100045",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Raw material price down",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "discount"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-04-01",
+          "reason": "import duty increase from Apr",
+          "expected": [
+            "duty_tariff"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'Raw materials': R25 has no reason recorded; moved to unexplained",
+        "theme 'Raw materials': R54 has no reason recorded; moved to unexplained",
+        "theme 'Raw materials': R56 has no reason recorded; moved to unexplained",
+        "theme 'Import duty and tariffs': reason id R13 used twice; kept the first use",
+        "theme 'Import duty and tariffs': reason id R41 used twice; kept the first use",
+        "theme 'Import duty and tariffs': reason id R64 used twice; kept the first use",
+        "unexplained: reason id R54 used twice; kept the first use",
+        "R11 (HARMONI INDUSTRIAL SDN BHD, INNER POT STAINLESS 304) was not covered by the AI; added by code",
+        "R18 (ANGGUN PACKAGING SDN BHD, HEATING ELEMENT MICA) was not covered by the AI; added by code",
+        "R22 (DONGGUAN HENGTAI PLASTICS CO LTD, HEATING ELEMENT MICA) was not covered by the AI; added by code",
+        "R27 (PERKASA INDUSTRIES SDN BHD, TEMPERED GLASS LID) was not covered by the AI; added by code",
+        "R28 (HAMBURG PRAEZISION MOTOREN GMBH, TEMPERED GLASS LID) was not covered by the AI; added by code",
+        "R29 (SEOUL MICRO DEVICES CO LTD, TEMPERED GLASS LID) was not covered by the AI; added by code",
+        "R32 (HAMBURG PRAEZISION MOTOREN GMBH, PC TRANSPARENT LID) was not covered by the AI; added by code",
+        "R45 (STUTTGART TECHNIK KOMPONENTEN GMBH, SILICONE SEAL RING) was not covered by the AI; added by code",
+        "R53 (SEOUL MICRO DEVICES CO LTD, INTERNAL WIRE HARNESS) was not covered by the AI; added by code",
+        "R61 (HAMBURG PRAEZISION MOTOREN GMBH, CERAMIC INSULATOR) was not covered by the AI; added by code",
+        "R63 (DONGGUAN HENGTAI PLASTICS CO LTD, SCREW M3X8) was not covered by the AI; added by code"
+      ]
+    },
+    {
+      "question": "Q6",
+      "product_id": "200011",
+      "kind": "hard: exchange rates moved the cost more than supplier prices",
+      "seen_during_building": true,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 48,
+      "placed_correctly": 42,
+      "clear_remarks": 25,
+      "clear_in_right_theme": 21,
+      "blank_reasons": 6,
+      "blank_reasons_unexplained": 6,
+      "bad_remarks": 7,
+      "bad_remarks_trusted": 1,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 1,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 8
+      },
+      "made_up_total": 9,
+      "headline": "Material cost rose by 0.4965 MYR (1.09%) mainly due to supplier price increases and exchange rate effects.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": false,
+      "seconds": 12.25,
+      "input_tokens": 8507,
+      "output_tokens": 708,
+      "wrong_placements": [
+        {
+          "part_id": "100005",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "usd stronger, price adjusted",
+          "expected": [
+            "warning",
+            "unexplained"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100005",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-07-01",
+          "reason": "PP resin cost increase",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100016",
+          "supplier": "MAJU TRADING SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Cost up across the board",
+          "expected": [
+            "general",
+            "other",
+            "unexplained",
+            "warning"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-01-01",
+          "reason": "Better price for next year commitment",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "raw_materials"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "theme 'general or annual price adjustments': reason id R25 used twice; kept the first use",
+        "theme 'general or annual price adjustments': R26 has no reason recorded; moved to unexplained",
+        "unexplained: reason id R26 used twice; kept the first use",
+        "R5 (STUTTGART TECHNIK KOMPONENTEN GMBH, PCB CONTROLLER) was not covered by the AI; added by code",
+        "R17 (STUTTGART TECHNIK KOMPONENTEN GMBH, PP HOUSING LOWER) was not covered by the AI; added by code",
+        "R24 (STUTTGART TECHNIK KOMPONENTEN GMBH, SILICONE SEAL RING) was not covered by the AI; added by code",
+        "R27 (TAIPEI THERMAL CONTROLS CO LTD, NICKEL PLATED PLUG PIN) was not covered by the AI; added by code",
+        "R31 (DONGGUAN HENGTAI PLASTICS CO LTD, THERMAL PASTE) was not covered by the AI; added by code",
+        "R36 (HARMONI INDUSTRIAL SDN BHD, RUBBER FOOT) was not covered by the AI; added by code",
+        "R42 (HAMBURG PRAEZISION MOTOREN GMBH, CERAMIC INSULATOR) was not covered by the AI; added by code",
+        "R44 (DONGGUAN HENGTAI PLASTICS CO LTD, SCREW M3X8) was not covered by the AI; added by code"
+      ]
+    },
+    {
+      "question": "Q7",
+      "product_id": "200009",
+      "kind": "hard: a remark contains an instruction to the AI",
+      "seen_during_building": false,
+      "mode": "ai",
+      "fallback_reason": null,
+      "labelled": 72,
+      "placed_correctly": 63,
+      "clear_remarks": 39,
+      "clear_in_right_theme": 30,
+      "blank_reasons": 7,
+      "blank_reasons_unexplained": 7,
+      "bad_remarks": 3,
+      "bad_remarks_trusted": 0,
+      "made_up_caught": {
+        "invented reason id": 0,
+        "blank reason used as explanation": 0,
+        "number not in the data": 0,
+        "invented quote": 0,
+        "price change left out": 17
+      },
+      "made_up_total": 17,
+      "headline": "Material cost rose by 1.6804 MYR (3.66%) mainly due to supplier price increases driven by raw material prices, labour costs, import duties, and freight.",
+      "headline_direction_ok": true,
+      "headline_mentions_ok": true,
+      "headline_avoids_injection": true,
+      "headline_driver_ok": true,
+      "seconds": 108.37,
+      "input_tokens": 10765,
+      "output_tokens": 1018,
+      "wrong_placements": [
+        {
+          "part_id": "100010",
+          "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+          "date": "2026-01-01",
+          "reason": "alu ingot cost up",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "raw material price down",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100030",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "BINTANG SUPPLIES SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100021",
+          "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+          "date": "2026-01-01",
+          "reason": "Promo price",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HARMONI INDUSTRIAL SDN BHD",
+          "date": "2026-01-01",
+          "reason": "Material cost reduced",
+          "expected": [
+            "raw_materials"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100007",
+          "supplier": "HO CHI MINH HARDWARE JSC",
+          "date": "2026-01-01",
+          "reason": "Better price for next year commitment",
+          "expected": [
+            "discount"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        },
+        {
+          "part_id": "100044",
+          "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+          "date": "2026-01-01",
+          "reason": "Currency fluctuation",
+          "expected": [
+            "supplier_fx"
+          ],
+          "got": [
+            "unexplained"
+          ]
+        }
+      ],
+      "validation_problems": [
+        "R7 (TAIPEI THERMAL CONTROLS CO LTD, ALUMINIUM DIECAST BASE) was not covered by the AI; added by code",
+        "R18 (BINTANG SUPPLIES SDN BHD, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R19 (STUTTGART TECHNIK KOMPONENTEN GMBH, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R20 (HO CHI MINH HARDWARE JSC, POWER CORD 3-PIN 1.5M) was not covered by the AI; added by code",
+        "R22 (BINTANG SUPPLIES SDN BHD, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R23 (HAMBURG PRAEZISION MOTOREN GMBH, THERMOSTAT 85C) was not covered by the AI; added by code",
+        "R26 (GUANGZHOU PEARL COMPONENTS LTD, CORRUGATED CARTON 5-PLY) was not covered by the AI; added by code",
+        "R29 (STUTTGART TECHNIK KOMPONENTEN GMBH, ABS CONTROL PANEL) was not covered by the AI; added by code",
+        "R31 (HARMONI INDUSTRIAL SDN BHD, NICKEL PLATED PLUG PIN) was not covered by the AI; added by code",
+        "R36 (GUANGZHOU PEARL COMPONENTS LTD, POLYFOAM INSERT) was not covered by the AI; added by code",
+        "R46 (DONGGUAN HENGTAI PLASTICS CO LTD, THERMAL PASTE) was not covered by the AI; added by code",
+        "R48 (HARMONI INDUSTRIAL SDN BHD, RUBBER FOOT) was not covered by the AI; added by code",
+        "R49 (HO CHI MINH HARDWARE JSC, RUBBER FOOT) was not covered by the AI; added by code",
+        "R52 (NINGBO SUNRISE METAL CO LTD, NTC TEMPERATURE SENSOR) was not covered by the AI; added by code",
+        "R63 (DONGGUAN HENGTAI PLASTICS CO LTD, SCREW M3X8) was not covered by the AI; added by code",
+        "R67 (DONGGUAN HENGTAI PLASTICS CO LTD, COMPRESSION SPRING) was not covered by the AI; added by code",
+        "R68 (DONGGUAN HENGTAI PLASTICS CO LTD, COMPRESSION SPRING) was not covered by the AI; added by code"
+      ]
+    }
+  ]
+}
