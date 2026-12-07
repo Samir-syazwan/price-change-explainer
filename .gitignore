@@ -1,0 +1,35 @@
+# Secrets: never commit
+.env
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node (not used in Scenario 1, listed as SUBMISSION.md asks)
+node_modules/
+.nuxt/
+.output/
+.data/
+
+# Build output and installers
+build/
+dist/
+*.exe
+*.spec.bak
+
+# Databases
+*.sqlite
+*.db
+
+# Company data: never commit the real legacy files or anything derived from them
+exports/
+company_files/
+# ...except the small fictional sample cut by sample_data/make_sample.py
+!sample_data/exports/
+!sample_data/company_files/
+legacy-sap-image.tar
+output/
+backups/
