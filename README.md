@@ -30,10 +30,11 @@ This tool, used by **procurement buyers and managers**:
 
 ## Demo video
 
-<!-- Upload the video (up to 3 minutes, under 10 MB) by dragging it into this file in the GitHub editor;
-     GitHub puts its link here. See GITHUB_GUIDE.md in the course folder. -->
-*Video coming: install, first-run setup with the sample, one product explained, and the hard case (product 200011,
-where exchange rates moved the cost more than supplier prices).*
+The cleaning, the product list, one product explained with every reason traced to its file, sheet and row, the hard
+case (product 200011, where exchange rates moved the cost more than supplier prices) and the data checks. Captions
+only, 2:27.
+
+https://github.com/user-attachments/assets/06f0de99-49df-4711-8334-6d1b8581ab31
 
 ## Install and use (no programming needed)
 
